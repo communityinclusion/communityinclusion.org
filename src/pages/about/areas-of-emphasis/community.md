@@ -18,10 +18,10 @@ hide_title: true
 <h2 class="card-title">Community Life Engagement </h2>
 <div class="row">
     <div class="col-sm-2 d-flex flex-column  align-items-center ">
-    <img src="/images/thumbs/CLE-square-logo_x.png" alt="Community Life Engagement" class="img-fluid" style="max-width:100px">
-    <img src="/images/thumbs/cle-toolkit_x.png" alt="Community Life Engagement Toolkit" class="img-fluid" style="max-width:100px"/></div>
+    <img src="/images/thumbs/CLE-square-logo_x.png" alt="Community Life Engagement" class="img-fluid" style="max-width:150px">
+    <img src="/images/thumbs/cle-toolkit_x.png" alt="Community Life Engagement Toolkit" class="img-fluid" style="max-width:200px"/></div>
     <div class="col-sm-10"><p class="p-3">Community Life Engagement is about increasing access to and participation in the life of the community through activities such as volunteer work, adult or continuing education, recreation, and any other ways people engage in community outside of work.</p>
-<p><a href="https://cletoolkit.communityinclusion.org/" class="btn btn-outline-primary">Learn more about Community Life Engagement</a></p>
+<p><a href="https://cletoolkit.communityinclusion.org/" class="btn btn-outline-primary">Learn more about Community Life Engagement Toolkit for Service Providers</a></p>
 <hr>
 <h3 class="h4">Product Spotlight</h3>
 <div class="row row-cols-1 row-cols-md-3 g-4">
@@ -53,7 +53,6 @@ hide_title: true
     </div>
   </div>
 </div>
-
 </div>
 </div>
 </div>
@@ -64,7 +63,7 @@ hide_title: true
     <div class="col-sm-2 d-flex flex-column  align-items-center ">    
         <img src="/images/thumbs/gator_thumbnail_x.png" class="img-fluid" style="max-width:100px" alt="Gator" />
                     <img src="/images/thumbs/CIVIC_square_web_x.png" class="img-fluid" style="max-width:100px" alt = "Youth Voice Youth Choice site" />
-                    <img src="/images/thumbs/moddc.png" class="img-fluid" style="max-width:100px" alt = "MODDC" />
+                    <img src="/images/thumbs/moddc.png" class="img-fluid" style="max-width:150px" alt = "MODDC" />
                     </div>
     <div class="col-sm-10"><p class="p-3">People with disabilities should be the drivers of their own lives. We conduct research and share resources about alternative decision-making options for youth and adults with disabilities, their families, and professionals.</p>
 <p><a href="https://gator.communityinclusion.org/" class="btn btn-outline-primary">Learn more about the Guardianship Alternatives and Transfer of Rights Project</a></p>
