@@ -149,9 +149,7 @@ Prepare for this Exciting Opportunity</h3>
   </div>
 </div>
 </div>
-
   </div>
-</div>
 </div>
 
 <div class="card shadow-sm p-3 m-3">
@@ -202,7 +200,6 @@ Prepare for this Exciting Opportunity</h3>
 </div>
 </div>
   </div>
-</div>
 
 <div class="card shadow-sm p-3 m-3">
 <h2 class="card-title">Civic Engagement</h2>
@@ -253,10 +250,8 @@ Prepare for this Exciting Opportunity</h3>
   </div>
 </div>
 </div>
-
 </div>
   </div>
-</div>
 
 <div class="card shadow-sm p-3 m-3">
 <h2 class="card-title">Engaging People with Disabilities</h2>
@@ -301,5 +296,3 @@ Design and Implement Research</h3>
 </div>
 </div>
   </div>
-
-</div>
