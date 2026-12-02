@@ -1,0 +1,162 @@
+- generic [ref=f2e4]:
+  - link "Skip to main content" [ref=f2e5] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f2e6]:
+    - banner [ref=f2e7]:
+      - generic [ref=f2e9]:
+        - paragraph [ref=f2e10]: ICI at the University of Massachusetts Boston
+        - navigation "ICI focus areas" [ref=f2e11]:
+          - link [ref=f2e12] [cursor=pointer]:
+            - /url: /about/areas-of-emphasis/employment
+            - img "Employment" [ref=f2e13]
+          - link [ref=f2e14] [cursor=pointer]:
+            - /url: /about/areas-of-emphasis/education
+            - img "Education" [ref=f2e15]
+          - link [ref=f2e16] [cursor=pointer]:
+            - /url: /
+            - img "Institute for Community Inclusion" [ref=f2e17]
+          - link [ref=f2e18] [cursor=pointer]:
+            - /url: /about/areas-of-emphasis/community
+            - img "Community Life" [ref=f2e19]
+          - link [ref=f2e20] [cursor=pointer]:
+            - /url: /about/areas-of-emphasis/healthcare
+            - img "Health Care" [ref=f2e21]
+        - paragraph [ref=f2e22]:
+          - emphasis [ref=f2e23]: advancing access and opportunity for people with disabilities
+    - navigation "Main" [ref=f2e24]:
+      - list [ref=f2e28]:
+        - listitem [ref=f2e29]:
+          - link "Home" [ref=f2e30] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f2e31]:
+          - link "News" [ref=f2e32] [cursor=pointer]:
+            - /url: /news
+        - listitem [ref=f2e33]:
+          - button "About" [ref=f2e34] [cursor=pointer]
+        - listitem [ref=f2e35]:
+          - button "Projects" [ref=f2e36] [cursor=pointer]
+        - listitem [ref=f2e37]:
+          - button "Services" [ref=f2e38] [cursor=pointer]
+        - listitem [ref=f2e39]:
+          - link "Publications" [ref=f2e40] [cursor=pointer]:
+            - /url: /publications
+        - listitem [ref=f2e41]:
+          - link "Online Learning" [ref=f2e42] [cursor=pointer]:
+            - /url: /onlinelearning
+  - main [ref=f2e43]:
+    - generic [ref=f2e44]:
+      - navigation "Breadcrumb" [ref=f2e46]:
+        - list [ref=f2e47]:
+          - listitem [ref=f2e48]:
+            - link "Home" [ref=f2e49] [cursor=pointer]:
+              - /url: /
+          - generic [aria-hidden] [ref=f2e50]: /
+          - listitem [ref=f2e51]:
+            - link "Projects" [ref=f2e52] [cursor=pointer]:
+              - /url: /projects
+          - generic [aria-hidden] [ref=f2e53]: /
+          - listitem [ref=f2e54]:
+            - link "Missouri Power of Choice Project" [ref=f2e55] [cursor=pointer]:
+              - /url: /projects/mpcp
+      - heading "Missouri Power of Choice Project" [level=1] [ref=f2e57]
+      - generic [ref=f2e58]:
+        - img "Missouri Power of Choice Project logo" [ref=f2e62]
+        - paragraph [ref=f2e63]:
+          - text: People with intellectual and/or developmental disabilities (IDD) have the right to make decisions for themselves. They should be supported to take risks, learn from mistakes, and make their own choices. This is called
+          - strong [ref=f2e64]: self-determination
+          - text: . People with IDD who have guardians are less likely to make decisions about important parts of their lives, such as where they live, who they live with, what they do during the day, and what they buy with their money. Guardianship is a legal process where a court decides that a person cannot make decisions and gives another person, called a guardian, the power to make legal decisions for them.
+        - paragraph [ref=f2e65]:
+          - text: One alternative to guardianship is
+          - strong [ref=f2e66]: Supported Decision-Making (SDM)
+          - text: . With SDM, the person with IDD remains the decisionmaker and gets help from supporters. The person chooses their own supporters, who can provide advice. Supported decision-making and other alternatives to guardianship help people keep their rights and keep them at the center of all decisions.
+        - paragraph [ref=f2e67]: The goal of this project is to increase knowledge about alternatives to guardianship for Missouri youth. We want to help change how things are done so fewer youth with IDD start guardianship.
+        - paragraph [ref=f2e68]: "The project will focus on sharing information with:"
+        - list [ref=f2e69]:
+          - listitem [ref=f2e70]: Youth with IDD and their parents
+          - listitem [ref=f2e71]: Professionals who work with youth with IDD
+        - paragraph [ref=f2e72]:
+          - text: As part of the project, we will train
+          - strong [ref=f2e73]: 20 Missouri youth with IDD
+          - text: about alternatives to guardianship and help them get involved with local organizations so they can influence system change. Systems change means changing rules and laws to make services better. Many Missouri partners have already agreed to work with Missouri youth ambassadors. Benefits to partners include technical assistance about alternatives to guardianship from Power of Choice staff, support on mentorship, and connections with youth advocates who are powerful voices for change.
+        - paragraph [ref=f2e74]: We will also have a webinar series for professionals who support youth with IDD, including lawyers, judges, doctors, nurses, and teachers.
+        - paragraph [ref=f2e75]:
+          - text: This project is funded by the
+          - strong [ref=f2e76]: Missouri Developmental Disabilities Council
+          - text: and is a partnership between
+          - strong [ref=f2e77]: SABE and ICI/UMass Boston
+          - text: .
+        - paragraph [ref=f2e78]:
+          - text: For more information about the project, please contact
+          - strong [ref=f2e79]: Allison Hall
+          - text: at
+          - link "Allison.hall@umb.edu" [ref=f2e80] [cursor=pointer]:
+            - /url: mailto:Allison.hall@umb.edu
+          - text: .
+  - contentinfo "Footer" [ref=f2e81]:
+    - generic [ref=f2e84]:
+      - generic [ref=f2e85]:
+        - heading "Contact" [level=2] [ref=f2e86]
+        - generic [ref=f2e88]:
+          - text: "ICI at UMass BostonUMass Boston100 Morrissey Blvd.Wheatley Hall, 4th Floor - Office 173Boston, Massachusetts 02125Voice: (617) 287-4300Email:"
+          - link "ici@umb.edu" [ref=f2e89] [cursor=pointer]:
+            - /url: mailto:ici@umb.edu
+      - generic [ref=f2e90]:
+        - heading "Links" [level=2] [ref=f2e91]
+        - list [ref=f2e92]:
+          - listitem [ref=f2e93]:
+            - link "About ICI" [ref=f2e94] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f2e95]:
+            - link "Areas of Emphasis" [ref=f2e96] [cursor=pointer]:
+              - /url: /about/areas-of-emphasis
+          - listitem [ref=f2e97]:
+            - link "Projects" [ref=f2e98] [cursor=pointer]:
+              - /url: /projects
+          - listitem [ref=f2e99]:
+            - link "Services" [ref=f2e100] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f2e101]:
+            - link "Subscribe (opens in new tab)" [ref=f2e102] [cursor=pointer]:
+              - /url: https://lp.constantcontactpages.com/sl/VAsWN3m/ici
+              - text: Subscribe
+              - generic [ref=f2e103]: (opens in new tab)
+          - listitem [ref=f2e104]:
+            - link "Contact" [ref=f2e105] [cursor=pointer]:
+              - /url: /about/contact
+          - listitem [ref=f2e106]:
+            - link "Jobs at ICI" [ref=f2e107] [cursor=pointer]:
+              - /url: /jobs
+          - listitem [ref=f2e108]:
+            - link "Donate" [ref=f2e109] [cursor=pointer]:
+              - /url: /donate
+      - generic [ref=f2e110]:
+        - heading "Social" [level=2] [ref=f2e111]
+        - list [ref=f2e112]:
+          - listitem [ref=f2e113]:
+            - link "Twitter (opens in new tab)" [ref=f2e114] [cursor=pointer]:
+              - /url: https://twitter.com/ICInclusion
+          - listitem [ref=f2e117]:
+            - link "Instagram (opens in new tab)" [ref=f2e118] [cursor=pointer]:
+              - /url: https://www.instagram.com/communityinclusion/
+          - listitem [ref=f2e121]:
+            - link "Facebook (opens in new tab)" [ref=f2e122] [cursor=pointer]:
+              - /url: https://www.facebook.com/communityinclusion/
+          - listitem [ref=f2e125]:
+            - link "Tumblr (opens in new tab)" [ref=f2e126] [cursor=pointer]:
+              - /url: https://communityinclusion.tumblr.com/
+          - listitem [ref=f2e129]:
+            - link "YouTube (opens in new tab)" [ref=f2e130] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/communityinclusion
+    - generic [ref=f2e135]:
+      - img "Institute for Community Inclusion" [ref=f2e137]
+      - paragraph [ref=f2e139]: © 2026 The ICI was founded in 1967, and is a program at the University of Massachusetts Boston and Boston Children’s Hospital. The ICI is a University Center for Excellence in Developmental Disabilities, part of the national network started by President John F. Kennedy. OPE0075339
+      - list [ref=f2e141]:
+        - listitem [ref=f2e142]:
+          - link "Privacy" [ref=f2e143] [cursor=pointer]:
+            - /url: /about/privacy
+        - listitem [ref=f2e144]:
+          - link "Accessibility" [ref=f2e145] [cursor=pointer]:
+            - /url: /about/accessibility
+        - listitem [ref=f2e146]:
+          - link "Donate" [ref=f2e147] [cursor=pointer]:
+            - /url: /donate

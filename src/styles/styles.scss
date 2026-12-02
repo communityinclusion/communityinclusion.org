@@ -11,3 +11,35 @@ $cyan:    #9bd4f4!default;
 $link-color: #0f6a99 !default;
 @import "custom.css";
 @import "~bootstrap/scss/bootstrap";
+
+// Standard logo area at the top of Project Spotlight cards
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  padding: 1rem 1rem 0;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    max-width: 100%;
+  }
+
+  img {
+    max-height: 100%;
+    max-width: 100%;
+    width: auto;
+    object-fit: contain;
+  }
+}
+
+.card-head + .card-body .card-title {
+  text-align: center;
+
+  a {
+    font-weight: 700;
+  }
+}
