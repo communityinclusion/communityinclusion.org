@@ -331,6 +331,23 @@ description: "List of ICI Projects"
       </div>
     </div>
   </div>
+   <div class="col-md-6 mb-4 d-flex align-self-stretch">
+    <div class="card shadow-sm p-3">
+      <div class="row">
+        <div class="col-md-3">
+          <div class="card-image">
+            <img src="../../images/project_logos/pfp-sq-logo.png" alt="Logo" />
+          </div>
+        </div>
+        <div class="col-md-9">
+          <div class="card-body">
+            <h2 class="card-title"><a href="https://pfpinclusion.org/">Professional Fellows Program on Disability and Civic Society</a></h2>
+            <p>The Professional Fellows Program on Disability and Civic Society is a program for mid-career disability professionals (fellows) from East Africa to exchange and implement best practices for civic engagement with fellows from US host organizations. Together, the fellows address key policy or practice issue related to disability and adopt new approaches to strengthening civic societies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 
 

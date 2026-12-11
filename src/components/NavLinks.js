@@ -76,6 +76,7 @@ const activeLinkStyle = {
              <li><Link to="/projects/gator">GATOR</Link></li>
              <li><Link to="/projects/macihet">MACIHET</Link></li>
              <li> <Link to="/projects/employmentfirstma">Employment First Massachusetts</Link></li >
+             <li><Link to = "https://pfpinclusion.org/"> Professional Fellows Program </Link></li>
         </ul>
       </div>
 
@@ -95,6 +96,7 @@ const activeLinkStyle = {
 <li><Link to="/projects/youthvoice">CYVYC</Link></li>
 <li><Link to ="/projects/arrt">ARRT</Link></li>
 <li><Link to = "/projects/ecle"> Supporting Employment & Community Life Engagement </Link></li>
+
 
         </ul>
       </div>
