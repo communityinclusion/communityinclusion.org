@@ -35,6 +35,8 @@ import DN90_R_thumb from '../../images/pub-thumbs/DN90_R_thumb.jpg'
 import EVR_CP_quickguide_R_thumb from '../../images/pub-thumbs/EVR_CP_quickguide_R_thumb.jpg'
 import IN64_R_thumb from '../../images/pub-thumbs/IN64_R_thumb.jpg'
 import DN_89_R_thumb from '../../images/pub-thumbs/DN_89_R_thumb.jpg'
+import IB21_update_2024_thumb from '../../images/pub-thumbs/IB21-update-2024_8page_F_WR-1-thumb.png'
+import IB21_update_2024_8page_F_WR_pdf from '../../files/IB21_update_2024_8page_F_WR.pdf'
 import PP_SP_UDAC_staff_shortages_pdf from '../../files/PP_SP_UDAC_staff_shortages_R.pdf'
 import PE_implmentation_risk_mitigation_pdf from '../../files/PE_implmentation_risk_mitigation_F_R.pdf'
 import PE_implementation_Jobsville_pdf from '../../files/PE_implementation_Jobsville_F_R2.pdf'
@@ -466,6 +468,19 @@ class PublicationsPage extends React.Component {
                         </div>
                       </div>
                     </div>
+                    <div className="card m-3">
+                      <div className="row">
+                        <div className="col-md-2">
+                          <div className="card-image">
+                            <img src={IB21_update_2024_thumb} className="img-fluid" alt="The 30-Day Job Development Action Plan cover" />
+                          </div>
+                        </div>
+                        <div className="col-md-10 card-body">
+                          <h3 className="card-title"><a href={IB21_update_2024_8page_F_WR_pdf}><span className="badge bg-primary pb-1">New</span> The 30-Day Job Development Action Plan</a></h3>
+                          <p className="card-text">Finding the right job takes time and initiative. The 30-Day Job Development Action Plan is a person-centered tool to help set job seekers with disabilities on the path to success by breaking the job search process into small, workable tasks. This brief will guide employment specialists through the process of developing and reviewing the 30-day plan with the job seekers they support.</p>
+                        </div>
+                      </div>
+                    </div>
                 <div className="card m-3">
                 <div className="row">
     <div className="col-md-2">
@@ -578,7 +593,6 @@ that are fully reflective of their own interests and preferences.</p>
     <p className="card-text">Due to the COVID-19 pandemic, public agencies, day and employment service providers, people with disabilities and family members have had to quickly adjust to changes in how services and supports are provided. The publications and resources provided here have been developed to help guide professionals, individuals, and families through this challenging time as we develop new approaches to providing day and employment services, vocational rehabilitation, and supporting community life engagement.</p>
 </div>
 </div>
-
 </div>
                 </AccordionItemPanel>
             </AccordionItem>
