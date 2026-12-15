@@ -37,6 +37,7 @@ import IN64_R_thumb from '../../images/pub-thumbs/IN64_R_thumb.jpg'
 import DN_89_R_thumb from '../../images/pub-thumbs/DN_89_R_thumb.jpg'
 import IB21_update_2024_thumb from '../../images/pub-thumbs/IB21-update-2024_8page_F_WR-1-thumb.png'
 import IB21_update_2024_8page_F_WR_pdf from '../../files/IB21_update_2024_8page_F_WR.pdf'
+import IB21_update_2024_8page_F_Forms_WR_fillable_pdf from '../../files/IB21-update-2024_8page_F_Forms_WR-fillable.pdf'
 import PP_SP_UDAC_staff_shortages_pdf from '../../files/PP_SP_UDAC_staff_shortages_R.pdf'
 import PE_implmentation_risk_mitigation_pdf from '../../files/PE_implmentation_risk_mitigation_F_R.pdf'
 import PE_implementation_Jobsville_pdf from '../../files/PE_implementation_Jobsville_F_R2.pdf'
@@ -477,8 +478,8 @@ class PublicationsPage extends React.Component {
                         </div>
                         <div className="col-md-10 card-body">
                           <h3 className="card-title"><a href={IB21_update_2024_8page_F_WR_pdf}><span className="badge bg-primary pb-1">New</span> The 30-Day Job Development Action Plan</a></h3>
-                          <p className="card-text">Finding the right job takes time and initiative. The 30-Day Job Development Action Plan is a person-centered tool to help set job seekers with disabilities on the path to success by breaking the job search process into small, workable tasks. This brief will guide employment specialists through the process of developing and reviewing the 30-day plan with the job seekers they support.</p>
-                        </div>
+                          <p className="card-text">Finding the right job takes time and initiative. The 30-Day Job Development Action Plan is a person-centered tool to help set job seekers with disabilities on the path to success by breaking the job search process into small, workable tasks. This brief will guide employment specialists through the process of developing and reviewing the 30-day plan with the job seekers they support. (Download a <a href={IB21_update_2024_8page_F_Forms_WR_fillable_pdf}>fillable version of The 30-Day Job Development Action Plan</a>)</p>
+                        </div>I
                       </div>
                     </div>
                 <div className="card m-3">
