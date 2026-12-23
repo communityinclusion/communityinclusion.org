@@ -59,7 +59,7 @@ thumbnail: "../../images/ICI.png"
              </h2>
              <p>We accept applications from all local school districts for students who are 18-21, receiving transition services, and meet MAIPSE eligibility requirements. If you are unsure whether your school is already a partner, please contact us. </p>
              <p><strong>Application Deadline for Fall Semester Start:</strong>
-             <br>Due February 20 </p>
+             <br>Due February 12, 2027 </p>
           <p><a href="/files/maicei/UMassBostonInclusiveEdInitiativeApplication.pdf" class="btn btn-outline-dark" type="button">Download Application</a></p>
         </div>
       </div>
@@ -236,7 +236,6 @@ thumbnail: "../../images/ICI.png"
 </p>
 </section>
 <hr>
-
 
 <p>ICI<br>
   University of Massachusetts Boston<br>
